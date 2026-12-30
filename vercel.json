@@ -1,8 +1,16 @@
 {
   "rewrites": [
-    { "source": "/api/redash", "destination": "/api/redash.js" }
+    {
+      "source": "/api/redash",
+      "destination": "/api/redash.js"
+    }
   ],
   "functions": {
-    "api/redash.js": { "maxDuration": 60 }
+    "api/redash.js": {
+      "maxDuration": 60
+    },
+    "api/health.js": {
+      "maxDuration": 60
+    }
   }
 }
